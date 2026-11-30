@@ -158,6 +158,8 @@ Besides the air, the body meets (0.2.0; each can be switched off in `body.yml`):
 
 `/bodytemp` lists what is warming or chilling you right now.
 
+**Who it applies to:** players in survival and adventure (`game-modes` in `body.yml`), in every world unless `worlds` in `body.yml` says otherwise. In creative or spectator, in a world it's off for, or with the `liveexposure.bypass` permission (nobody has it by default, ops included), heat and cold don't touch you: your body settles back to normal, the HUD leaves out the body temperature section, and `/bodytemp` says "Heat and cold don't affect you here." Testing it in creative? Switch to survival to see it.
+
 - **Coming from LiveExposure:** remove its jar and leave its folder. On the next start EZclimates brings `plugins/LiveExposure/config.yml` over to `plugins/EZclimates/body.yml` and starts with body temperature on, and each player's body temperature and illness carry over as they join. While the LiveExposure jar is still installed, EZclimates leaves body temperature to it.
 - **The sun and the shade** come from EZvac's feels-like now (BETA 1.0 Pilot 4), so LiveExposure's own `shade` setting is gone.
 - **Kept as they were:** `/bodytemp`, the `liveexposure.use` and `liveexposure.bypass` permissions, and every other setting. `/liveexposure …` is `/ezclimates body …`.
